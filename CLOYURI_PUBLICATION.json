@@ -1,0 +1,8 @@
+{
+  "path": "device/qcom/kernelscripts",
+  "repository": "cloyuri_android_device_qcom_kernelscripts",
+  "source_revision": "fc124e9f15baf1ee398c84c2d5fba114fef383ef",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
